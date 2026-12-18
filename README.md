@@ -18,4 +18,3 @@ In Windows PowerShell, run `.\cricket-simulator.exe`. To build with CMake, use `
 - [Simulation source](src/main.cpp)
 - [Sample match and Gantt chart](examples/sample-run.txt)
 - [Project report](docs/project-report.pdf)
-- [Demo recording](https://github.com/Sohan023/multithreaded-cricket-simulator/releases/tag/project-demo)
